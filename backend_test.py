@@ -204,7 +204,8 @@ class TelegramGameBotTester:
         if self.failed_tests:
             print(f"\n❌ FAILED TESTS:")
             for test in self.failed_tests:
-                print(f"  - {test['name']}: {test.get('error', f\"Status {test.get('actual')} (expected {test.get('expected')})\")}") 
+                error_msg = test.get('error', f"Status {test.get('actual')} (expected {test.get('expected')})")
+                print(f"  - {test['name']}: {error_msg}") 
 
         return self.tests_passed == self.tests_run
 
