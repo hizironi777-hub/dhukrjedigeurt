@@ -784,7 +784,11 @@ const SettingsPage = () => {
             </div>
             <div className="flex items-center justify-between py-3 border-b border-zinc-800">
               <span className="text-zinc-400">Доступные игры</span>
-              <span className="text-white">5 игр</span>
+              <span className="text-white">13 игр</span>
+            </div>
+            <div className="flex items-center justify-between py-3 border-b border-zinc-800">
+              <span className="text-zinc-400">Туториалы</span>
+              <span className="text-emerald-400">Автоматические для новичков</span>
             </div>
           </div>
         </div>
@@ -794,38 +798,93 @@ const SettingsPage = () => {
           <h3 className="text-lg font-bold text-white mb-4 font-['Chakra_Petch'] uppercase">
             Команды бота
           </h3>
-          <div className="space-y-3 font-mono text-sm">
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/start</code>
-              <span className="text-zinc-400">- Главное меню</span>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-sm">
+            <div className="space-y-2">
+              <p className="text-zinc-500 uppercase text-xs mb-2">Основные</p>
+              <div className="flex gap-4">
+                <code className="text-fuchsia-400">/start</code>
+                <span className="text-zinc-400">- Главное меню</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-fuchsia-400">/help</code>
+                <span className="text-zinc-400">- Справка</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-fuchsia-400">/profile</code>
+                <span className="text-zinc-400">- Профиль</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-fuchsia-400">/leaderboard</code>
+                <span className="text-zinc-400">- Лидеры</span>
+              </div>
             </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/quiz</code>
-              <span className="text-zinc-400">- Викторина</span>
+            <div className="space-y-2">
+              <p className="text-zinc-500 uppercase text-xs mb-2">Классика</p>
+              <div className="flex gap-4">
+                <code className="text-cyan-400">/quiz</code>
+                <span className="text-zinc-400">- Викторина</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-cyan-400">/guess</code>
+                <span className="text-zinc-400">- Угадай число</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-cyan-400">/rpg</code>
+                <span className="text-zinc-400">- RPG</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-cyan-400">/blackjack</code>
+                <span className="text-zinc-400">- Блэкджек</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-cyan-400">/tictactoe</code>
+                <span className="text-zinc-400">- Крестики-нолики</span>
+              </div>
             </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/guess</code>
-              <span className="text-zinc-400">- Угадай число</span>
+            <div className="space-y-2">
+              <p className="text-zinc-500 uppercase text-xs mb-2">Казино</p>
+              <div className="flex gap-4">
+                <code className="text-amber-400">/slots</code>
+                <span className="text-zinc-400">- Слоты</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-amber-400">/dice</code>
+                <span className="text-zinc-400">- Кости</span>
+              </div>
             </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/rpg</code>
-              <span className="text-zinc-400">- RPG Приключение</span>
+            <div className="space-y-2">
+              <p className="text-zinc-500 uppercase text-xs mb-2">Головоломки</p>
+              <div className="flex gap-4">
+                <code className="text-emerald-400">/riddle</code>
+                <span className="text-zinc-400">- Загадки</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-emerald-400">/hangman</code>
+                <span className="text-zinc-400">- Виселица</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-emerald-400">/math</code>
+                <span className="text-zinc-400">- Математика</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-emerald-400">/movie</code>
+                <span className="text-zinc-400">- Угадай фильм</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-emerald-400">/truefalse</code>
+                <span className="text-zinc-400">- Правда/Ложь</span>
+              </div>
             </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/blackjack</code>
-              <span className="text-zinc-400">- Блэкджек</span>
-            </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/tictactoe</code>
-              <span className="text-zinc-400">- Крестики-нолики</span>
-            </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/profile</code>
-              <span className="text-zinc-400">- Мой профиль</span>
-            </div>
-            <div className="flex gap-4">
-              <code className="text-fuchsia-400">/leaderboard</code>
-              <span className="text-zinc-400">- Таблица лидеров</span>
+            <div className="space-y-2">
+              <p className="text-zinc-500 uppercase text-xs mb-2">Развлечения</p>
+              <div className="flex gap-4">
+                <code className="text-pink-400">/rps</code>
+                <span className="text-zinc-400">- Камень-ножницы</span>
+              </div>
+              <div className="flex gap-4">
+                <code className="text-pink-400">/magicball</code>
+                <span className="text-zinc-400">- Магический шар</span>
+              </div>
             </div>
           </div>
         </div>
