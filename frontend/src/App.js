@@ -645,7 +645,15 @@ const HistoryPage = () => {
     guess: "🔢",
     rpg: "⚔️",
     blackjack: "🃏",
-    tictactoe: "❌"
+    tictactoe: "❌",
+    slots: "🎰",
+    dice: "🎲",
+    riddle: "🧩",
+    hangman: "📝",
+    rps: "🪨",
+    math: "🧮",
+    emoji_movie: "🎬",
+    truefalse: "✅"
   };
 
   useEffect(() => {
