@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "project_name": "Telegram Game Bot Admin Panel",
+    "theme_name": "Cyber-Arcade Protocol",
+    "version": "1.0",
+    "designer": "E1"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "\"Chakra Petch\", sans-serif",
+      "body": "\"JetBrains Mono\", monospace",
+      "accent": "\"Orbitron\", sans-serif"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-6xl tracking-tighter uppercase",
+      "h2": "text-3xl md:text-4xl tracking-tight uppercase",
+      "h3": "text-2xl tracking-normal font-bold",
+      "body": "text-sm md:text-base leading-relaxed",
+      "small": "text-xs tracking-wider uppercase opacity-70"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;700&family=JetBrains+Mono:wght@300;400;700&family=Orbitron:wght@400;700&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#09090B",
+      "surface": "#18181B",
+      "surface_highlight": "#27272A",
+      "primary": "#D946EF",
+      "primary_glow": "rgba(217, 70, 239, 0.5)",
+      "secondary": "#06B6D4",
+      "secondary_glow": "rgba(6, 182, 212, 0.5)",
+      "accent": "#FACC15",
+      "danger": "#EF4444",
+      "success": "#10B981",
+      "text_primary": "#FAFAFA",
+      "text_secondary": "#A1A1AA",
+      "border": "#27272A",
+      "border_active": "#D946EF"
+    },
+    "gradients": {
+      "primary": "bg-gradient-to-r from-fuchsia-600 to-purple-600",
+      "secondary": "bg-gradient-to-r from-cyan-500 to-blue-600",
+      "surface": "bg-gradient-to-b from-zinc-900 to-black"
+    },
+    "usage": {
+      "body_bg": "bg-[#09090B]",
+      "card_bg": "bg-[#18181B]/80 backdrop-blur-md border border-white/10",
+      "text_main": "text-zinc-50",
+      "text_muted": "text-zinc-400"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-4 gap-4 p-4 md:p-6",
+      "card_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+    },
+    "spacing": {
+      "container_padding": "p-4 md:p-8",
+      "section_gap": "gap-8",
+      "element_gap": "gap-4"
+    },
+    "radius": {
+      "default": "rounded-none",
+      "card": "rounded-sm",
+      "button": "rounded-none"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-fuchsia-600 hover:bg-fuchsia-500 text-white font-bold py-2 px-6 rounded-none border border-fuchsia-400 shadow-[0_0_15px_rgba(217,70,239,0.3)] transition-all hover:shadow-[0_0_25px_rgba(217,70,239,0.6)] uppercase tracking-widest text-xs",
+      "secondary": "bg-transparent border border-cyan-500 text-cyan-400 hover:bg-cyan-950/30 hover:text-cyan-300 font-mono py-2 px-6 rounded-none transition-all uppercase text-xs",
+      "ghost": "text-zinc-400 hover:text-white hover:bg-white/5 py-2 px-4 rounded-none transition-colors"
+    },
+    "cards": {
+      "base": "bg-zinc-900/50 backdrop-blur-xl border border-white/10 p-6 relative overflow-hidden group hover:border-white/20 transition-colors",
+      "interactive": "cursor-pointer hover:border-fuchsia-500/50 hover:shadow-[0_0_30px_-10px_rgba(217,70,239,0.3)] transition-all duration-300",
+      "stat_card": "relative overflow-hidden bg-zinc-900 border border-zinc-800 p-6 flex flex-col justify-between h-full"
+    },
+    "inputs": {
+      "base": "bg-black/50 border border-zinc-800 focus:border-fuchsia-500 focus:ring-1 focus:ring-fuchsia-500 text-white placeholder-zinc-600 rounded-none px-4 py-2 w-full transition-all font-mono text-sm"
+    },
+    "navigation": {
+      "sidebar": "bg-zinc-950 border-r border-zinc-800 w-64 hidden md:flex flex-col h-screen sticky top-0",
+      "mobile_nav": "md:hidden fixed bottom-0 w-full bg-zinc-950 border-t border-zinc-800 z-50"
+    }
+  },
+  "visual_enhancers": {
+    "effects": [
+      "Scanlines: pointer-events-none fixed inset-0 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))] z-[100] bg-[length:100%_2px,3px_100%] pointer-events-none",
+      "Glow: shadow-[0_0_20px_rgba(var(--color-primary),0.5)]",
+      "Glass: backdrop-blur-xl bg-white/5"
+    ],
+    "animations": {
+      "hover_lift": "hover:-translate-y-1 transition-transform duration-200",
+      "pulse_slow": "animate-pulse duration-[3000ms]"
+    }
+  },
+  "assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-1"
+    },
+    "images": {
+      "avatars": [
+        {
+          "url": "https://images.unsplash.com/photo-1656761185428-951b06621492?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Cyberpunk Avatar 1",
+          "category": "user_avatar"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1653368653487-f55b96d90853?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Cyberpunk Avatar 2",
+          "category": "user_avatar"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1648526605941-d87e594f24f7?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Cyberpunk Avatar 3",
+          "category": "user_avatar"
+        }
+      ],
+      "game_thumbnails": [
+        {
+          "url": "https://images.unsplash.com/photo-1581181780490-cd1df3c8ee40?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Neon Abstract 1",
+          "category": "game_cover"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1635552322112-0194846b0d75?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Neon City",
+          "category": "game_cover"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1580459308366-62fa4bb7e6ce?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Dark Tunnel",
+          "category": "game_cover"
+        }
+      ]
+    }
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use rounded corners > 4px. This is a sharp, tech-focused UI.",
+      "Do not use light mode. This is a dark-only application.",
+      "Do not use serif fonts.",
+      "Do not use gradients on text unless it is a very large headline."
+    ],
+    "must_do": [
+      "Use 'data-testid' on all interactive elements.",
+      "Ensure all text has sufficient contrast against the dark background.",
+      "Use the 'Chakra Petch' font for all headers to maintain the gaming vibe.",
+      "Implement hover states that use glow or brightness increases, not just color changes."
+    ]
+  },
+  "instructions_to_main_agent": "You are building a 'God Mode' admin panel. It should feel powerful and precise. Use the provided color palette strictly. Implement the 'Scanlines' effect as a global overlay if possible (with very low opacity) to give it a CRT monitor feel. Use Recharts for data visualization with the neon colors defined in the palette."
+}
