@@ -8,57 +8,75 @@
 2. **Администратор** - управляет ботом через веб-панель
 
 ## Core Requirements
-- 5 типов игр: Quiz, Guess Number, RPG, Blackjack, Tic-Tac-Toe
+- 13 типов игр
 - Система очков и таблица лидеров
 - Веб-админ панель для мониторинга и управления
+- Туториалы для новичков
 
 ## What's Been Implemented (January 2026)
 
-### Telegram Bot
-- ✅ /start - главное меню с inline-клавиатурой
-- ✅ /quiz - викторина с вопросами
-- ✅ /guess - угадай число (1-10, 3 попытки)
-- ✅ /rpg - текстовое приключение с выборами
-- ✅ /blackjack - карточная игра 21
-- ✅ /tictactoe - крестики-нолики против бота
-- ✅ /profile - профиль игрока с статистикой
-- ✅ /leaderboard - таблица лидеров
+### Telegram Bot - 13 игр:
+**Классика:**
+- ✅ 🎯 /quiz - Викторина (+10 очков)
+- ✅ 🔢 /guess - Угадай число (до +30)
+- ✅ ⚔️ /rpg - RPG приключение (до +25)
+- ✅ 🃏 /blackjack - Блэкджек (+20)
+- ✅ ❌⭕ /tictactoe - Крестики-нолики (+15)
+
+**Казино:**
+- ✅ 🎰 /slots - Слоты (до +100 джекпот!)
+- ✅ 🎲 /dice - Кости (+15)
+
+**Головоломки:**
+- ✅ 🧩 /riddle - Загадки (до +20)
+- ✅ 📝 /hangman - Виселица (+25)
+- ✅ 🧮 /math - Математика (+15)
+- ✅ 🎬 /movie - Угадай фильм по эмодзи (+20)
+- ✅ ✅❌ /truefalse - Правда или ложь (+10)
+
+**Развлечения:**
+- ✅ 🪨 /rps - Камень-ножницы-бумага (+10)
+- ✅ 🎱 /magicball - Магический шар (fun)
 
 ### Admin Panel (Cyber-Arcade Protocol Design)
 - ✅ Dashboard - статистика бота
 - ✅ Leaderboard - таблица лидеров
-- ✅ Games - управление играми (вкл/выкл)
+- ✅ Games - управление 13 играми (вкл/выкл)
 - ✅ Users - список игроков
 - ✅ History - история игр
-- ✅ Settings - информация о боте
+- ✅ Settings - информация о боте и командах
 
-### Backend API
-- ✅ GET /api/stats - статистика
-- ✅ GET /api/users - пользователи
-- ✅ GET /api/leaderboard - лидеры
-- ✅ GET /api/game-configs - конфиги игр
-- ✅ PUT /api/game-configs - toggle игры
-- ✅ GET /api/history - история игр
+### Features
+- ✅ Автоматические туториалы при первом входе в игру
+- ✅ Система очков и прогресса
+- ✅ Inline-клавиатуры для удобной навигации
 
 ## Architecture
 - Backend: FastAPI + python-telegram-bot
 - Frontend: React + Recharts + TailwindCSS
 - Database: MongoDB
-- Design: Cyber-Arcade Protocol (dark theme, neon accents)
+- Design: Cyber-Arcade Protocol (dark theme)
+
+## Files
+- /app/backend/server.py - Бот и API
+- /app/frontend/src/App.js - Админ-панель
+- /app/TERMUX_SETUP.md - Инструкция для Termux
 
 ## Prioritized Backlog
 
 ### P0 (Done)
-- [x] Telegram bot с 5 играми
+- [x] 13 игр
 - [x] Веб-админ панель
 - [x] Система очков
+- [x] Туториалы для новичков
 
 ### P1 (Next)
 - [ ] Многопользовательские игры (PvP)
-- [ ] Больше вопросов для викторины
-- [ ] Уведомления админу
+- [ ] Ежедневные задания и бонусы
+- [ ] Система уровней
 
 ### P2 (Future)
 - [ ] Ачивки и бейджи
-- [ ] Ежедневные задания
 - [ ] Турниры
+- [ ] AI интеграция (платные API)
+- [ ] Реферальная система
