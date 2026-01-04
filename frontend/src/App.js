@@ -434,7 +434,15 @@ const GamesPage = () => {
     guess: "🔢",
     rpg: "⚔️",
     blackjack: "🃏",
-    tictactoe: "❌"
+    tictactoe: "❌",
+    slots: "🎰",
+    dice: "🎲",
+    riddle: "🧩",
+    hangman: "📝",
+    rps: "🪨",
+    math: "🧮",
+    emoji_movie: "🎬",
+    truefalse: "✅"
   };
 
   const gameNames = {
@@ -442,7 +450,15 @@ const GamesPage = () => {
     guess: "Угадай число",
     rpg: "RPG Приключение",
     blackjack: "Блэкджек",
-    tictactoe: "Крестики-нолики"
+    tictactoe: "Крестики-нолики",
+    slots: "Слоты",
+    dice: "Кости",
+    riddle: "Загадки",
+    hangman: "Виселица",
+    rps: "Камень-ножницы",
+    math: "Математика",
+    emoji_movie: "Угадай фильм",
+    truefalse: "Правда/Ложь"
   };
 
   useEffect(() => {
